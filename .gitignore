@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Ursina's cache of compressed models
+models_compressed/
+
+# Editor settings
+.vscode/
+.idea/
